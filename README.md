@@ -65,7 +65,7 @@ My focus is not just creating dashboards, but understanding the story behind the
 
 I'm always interested in connecting with fellow data enthusiasts, analysts, and professionals.
 
-- **LinkedIn:** [https://www.linkedin.com/in/sauro1/]
+- **LinkedIn:** [Connect](https://www.linkedin.com/in/sauro1)
 - **GitHub:** [SaurbOne](https://github.com/SaurbOne)
 
 ---
